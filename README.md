@@ -1,6 +1,6 @@
 Defence SLM – Offline Acronym Resolver
 
-Project Overview
+Project Overview:
 
 An offline Small Language Model designed to expand defence-related acronyms and summarize public defence policy documents without adding unsupported facts.
 
